@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahriar's AI Blog Post Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Shahriar's AI Blog Post Generator</h1>
+
+        <!-- Auth Section -->
+        <div id="authSection">
+            <div id="loginForm">
+                <h2>Login</h2>
+                <input type="text" id="loginUsername" placeholder="Username" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button id="loginBtn">Login</button>
+                <p>Don't have an account? <a href="#" id="showRegister">Register</a></p>
+            </div>
+            <div id="registerForm" style="display: none;">
+                <h2>Register</h2>
+                <input type="text" id="regUsername" placeholder="Username" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <input type="password" id="regPassword" placeholder="Password" required>
+                <button id="registerBtn">Register</button>
+                <p>Already have an account? <a href="#" id="showLogin">Login</a></p>
+            </div>
+        </div>
+
+        <!-- Post Section (hidden until logged in) -->
+        <div id="postSection" style="display: none;">
+            <h2>Generate a Blog Post</h2>
+            <form id="generateForm">
+                <input type="text" id="topicInput" placeholder="Enter a topic (e.g., Benefits of meditation)" required>
+                <button type="submit">Generate</button>
+            </form>
+            <div id="generationResult" style="display: none;">
+                <h3>Generated Content</h3>
+                <div id="generatedContent"></div>
+                <div>
+                    <input type="text" id="postTitle" placeholder="Enter a title for this post" required>
+                    <button id="savePostBtn">Save Post</button>
+                </div>
+            </div>
+
+            <hr>
+            <h2>Your Saved Posts</h2>
+            <ul id="postsList"></ul>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
